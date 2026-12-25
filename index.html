@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CodexMaster — Developer Portfolio</title>
+<meta name="description" content="Rollyboy88 (CodexMaster) — self-taught developer building Android tooling, loaders and game club admin panels.">
+<style>
+  :root{
+    --bg:#0b0f14; --panel:#121821; --line:#1f2a37;
+    --fg:#e6edf3; --muted:#8b98a9; --accent:#5b9dff; --accent2:#3ddc84;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:radial-gradient(1200px 600px at 80% -10%,#16233a 0%,transparent 60%),var(--bg);
+    color:var(--fg);font-family:ui-sans-serif,system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.6;
+  }
+  .wrap{max-width:960px;margin:0 auto;padding:48px 20px}
+  header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:12px}
+  .logo{
+    width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-weight:800;
+    background:linear-gradient(135deg,var(--accent),#7b5bff);color:#04101f;font-size:20px;
+  }
+  h1{font-size:26px;letter-spacing:-.5px}
+  .sub{color:var(--muted);font-size:14px}
+  nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:14px}
+  nav a:hover{color:var(--accent)}
+  .hero{margin:56px 0 40px}
+  .hero h2{font-size:clamp(30px,6vw,52px);line-height:1.1;letter-spacing:-1.5px}
+  .hero h2 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p{color:var(--muted);max-width:620px;margin-top:16px;font-size:17px}
+  .cta{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap}
+  .btn{
+    padding:11px 20px;border-radius:10px;text-decoration:none;font-weight:600;font-size:15px;
+    background:var(--accent);color:#04101f;transition:.15s;
+  }
+  .btn:hover{filter:brightness(1.1)}
+  .btn.ghost{background:transparent;color:var(--fg);border:1px solid var(--line)}
+  .btn.ghost:hover{border-color:var(--accent);color:var(--accent)}
+  h3.sec{font-size:13px;text-transform:uppercase;letter-spacing:2px;color:var(--muted);margin:44px 0 16px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+  .card{
+    background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;
+    transition:.15s;
+  }
+  .card:hover{border-color:#2c3d52;transform:translateY(-3px)}
+  .card h4{font-size:17px;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:14px}
+  .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+  .tag{font-size:12px;padding:3px 9px;border-radius:99px;background:#0e1520;border:1px solid var(--line);color:var(--accent2)}
+  .stack{display:flex;flex-wrap:wrap;gap:10px}
+  .chip{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 14px;font-size:14px;color:var(--fg)}
+  .chip b{color:var(--accent)}
+  footer{margin-top:56px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;
+    display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  a.link{color:var(--accent);text-decoration:none}
+  a.link:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="brand">
+      <div class="logo">C</div>
+      <div>
+        <h1>CodexMaster</h1>
+        <div class="sub">Rollyboy88 · Android &amp; Tooling Developer</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#stack">Stack</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Building <span>Android tooling</span><br>and self-hosted panels.</h2>
+    <p>
+      I'm a self-taught developer focused on on-device Android tooling: APK editors,
+      loader frameworks and admin panels for game clubs. I write small, sharp utilities —
+      mostly in Kotlin, Java and JavaScript — and publish the open-source parts on GitHub.
+    </p>
+    <div class="cta">
+      <a class="btn" href="https://github.com/Rollyboy88" target="_blank" rel="noopener">View GitHub</a>
+      <a class="btn ghost" href="#projects">See projects</a>
+    </div>
+  </section>
+
+  <h3 class="sec" id="projects">Open source projects</h3>
+  <div class="grid">
+    <div class="card">
+      <h4>LoaderForge</h4>
+      <p>An on-device APK editor for game loaders — rename, restyle, swap icons, images,
+         strings and re-sign, without a PC.</p>
+      <div class="tags"><span class="tag">Android</span><span class="tag">APK</span><span class="tag">Java</span></div>
+    </div>
+    <div class="card">
+      <h4>CODEXMASTER Game Club</h4>
+      <p>Club management repo — scripts and assets used to run and operate the
+         CodexMaster game club setup.</p>
+      <div class="tags"><span class="tag">Automation</span><span class="tag">Scripts</span></div>
+    </div>
+    <div class="card">
+      <h4>Build pipelines</h4>
+      <p>GitHub Actions workflows that compile and package Android apps automatically
+         on every push — no local toolchain needed.</p>
+      <div class="tags"><span class="tag">CI/CD</span><span class="tag">Actions</span><span class="tag">Gradle</span></div>
+    </div>
+  </div>
+
+  <h3 class="sec" id="stack">Toolbox</h3>
+  <div class="stack">
+    <div class="chip"><b>Android</b> · SDK, APKtool, signing</div>
+    <div class="chip"><b>Languages</b> · Kotlin, Java, JS, Python</div>
+    <div class="chip"><b>Web</b> · HTML, CSS, vanilla JS</div>
+    <div class="chip"><b>Automation</b> · GitHub Actions, bash</div>
+    <div class="chip"><b>Self-hosting</b> · Linux, panels, reverse proxies</div>
+    <div class="chip"><b>Tools</b> · git, gh CLI, Termux</div>
+  </div>
+
+  <h3 class="sec" id="contact">Contact</h3>
+  <div class="grid">
+    <div class="card">
+      <h4>GitHub</h4>
+      <p><a class="link" href="https://github.com/Rollyboy88" target="_blank" rel="noopener">github.com/Rollyboy88</a></p>
+    </div>
+    <div class="card">
+      <h4>Projects live here</h4>
+      <p>Every open-source project above is on my GitHub profile — issues and PRs welcome.</p>
+    </div>
+    <div class="card">
+      <h4>This site</h4>
+      <p>Static HTML served by GitHub Pages. No trackers, no cookies, no frameworks.</p>
+    </div>
+  </div>
+
+  <footer>
+    <span>© 2026 Rollyboy88 — CodexMaster</span>
+    <span>Built with plain HTML &amp; CSS · Hosted on GitHub Pages</span>
+  </footer>
+
+</div>
+</body>
+</html>
